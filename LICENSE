@@ -1,0 +1,77 @@
+SkyScope Source-Available License
+
+Copyright (c) 2026 dash1101. All rights reserved.
+
+This license covers SkyScope: its source code, art, text and everything
+else in this repository that is not listed under "Other people's work"
+below (together, "the Software").
+
+The Software is source-available, not open source. It is published so
+that people can see how it works and use it, not so that they can take it.
+
+1. What you may do
+
+   a. Read and study the source code.
+   b. Download, install and use the Software from this repository or its
+      web page for your own personal, non-commercial use, including running
+      the launcher on your own computer or home network for yourself and
+      the people you live with.
+   c. Fork this repository on GitHub, as GitHub's Terms of Service allow,
+      in order to propose changes back to it (issues and pull requests).
+      A contribution you send is licensed to the copyright holder under the
+      same terms as the Software, with the right to use and relicense it.
+   d. Quote short excerpts of the source code (a few lines) when discussing
+      or reporting on the Software, with a link back to this repository.
+
+2. What you may not do
+
+   a. Copy, publish, share, sell, rent, sublicense or otherwise distribute
+      the Software or any part of it, modified or not (apart from what
+      section 1 allows).
+   b. Publish, distribute, host for the public or offer a modified version,
+      a derivative work, or any software, app or website built from the
+      Software or substantial parts of it.
+   c. Present the Software, or any part or modified version of it, as your
+      own work, or remove, hide or change the copyright notices, the author
+      credits or this license.
+   d. Use the Software, or any part of it, for any commercial purpose,
+      including offering it as part of a paid product or service.
+   e. Use the name "SkyScope", its icon or its look in a way that suggests
+      your work is the Software or comes from its author.
+   f. Use the Software's source code, art or text to train, fine-tune or
+      evaluate machine-learning models.
+
+   Anything not expressly allowed in section 1 is not allowed. For anything
+   else (a redistribution, a port, a commercial use), ask the copyright
+   holder for written permission first.
+
+3. Other people's work
+
+   Parts of what the Software uses belong to others and stay under their
+   own licenses, which this license does not change:
+   - live flight data from the adsb.lol network (Open Database License),
+     fetched at run time;
+   - ZIP code locations from Zippopotam.us, fetched at run time;
+   - map outlines from world-atlas (ISC, built from Natural Earth, public
+     domain) and us-atlas (ISC, built from US Census Bureau cartographic
+     boundaries, public domain), loaded at run time;
+   - topojson-client (ISC), loaded at run time;
+   - the VT323 font (SIL Open Font License), loaded from Google Fonts.
+
+4. Ending
+
+   If you break this license, your permission to use the Software ends at
+   once, without notice.
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+   SkyScope is for fun and curiosity. It is not a source of navigation,
+   air traffic or safety information and must never be used as one.

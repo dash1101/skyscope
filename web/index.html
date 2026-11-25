@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SkyScope</title>
+<meta name="description" content="A retro 80s radar for live local flight tracking.">
+<meta name="theme-color" content="#05060d">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="bar">
+    <div class="logo"><span class="blk">▓▒░</span> SKY<b>SCOPE</b> <span class="blk">░▒▓</span></div>
+    <form id="zipForm" class="zip" autocomplete="off">
+      <label for="zip">ZIP ▸</label>
+      <input id="zip" inputmode="numeric" maxlength="5" pattern="\d{5}" placeholder="_____" aria-label="ZIP code">
+      <button type="submit">GO</button>
+    </form>
+    <div id="place" class="place">◄ NO LOCATION SET ►</div>
+    <div class="clocks"><span id="clockLocal"></span><span id="clockUtc"></span></div>
+  </header>
+
+  <main>
+    <section class="panel radar" id="radarPanel">
+      <div class="ptitle"><span>[ RADAR ]</span><span id="rangeTitle"></span></div>
+      <div class="scope" id="scope">
+        <canvas id="map"></canvas>
+        <div class="hud tl" id="hudCenter"></div>
+        <div class="hud tr" id="hudRange"></div>
+        <div class="hud bl">DATA ADSB.LOL · MAP NATURAL EARTH / US CENSUS</div>
+        <div class="zoombtns">
+          <button data-act="zoomin" title="Zoom in (+)">+</button>
+          <button data-act="zoomout" title="Zoom out (-)">−</button>
+          <button data-act="home" title="Home (H)">⌂</button>
+        </div>
+        <div class="overlay hidden" id="overlay"></div>
+      </div>
+    </section>
+
+    <aside class="side">
+      <section class="panel traffic">
+        <div class="ptitle"><span>[ TRAFFIC ]</span><span id="tgtCount">0</span></div>
+        <div class="tablewrap">
+          <table id="traffic">
+            <thead><tr><th>CALLSIGN</th><th>TYPE</th><th class="r">ALT</th><th class="r">GS</th><th class="r">DST</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="panel target" id="targetPanel">
+        <div class="ptitle"><span id="targetTitle">[ TARGET ]</span></div>
+        <div id="target" class="targetbody"></div>
+      </section>
+      <section class="panel legend">
+        <div class="ptitle"><span>[ ALTITUDE ]</span><span>FT</span></div>
+        <div class="altbar" id="altbar"></div>
+        <div class="altticks"><span>GND</span><span>5K</span><span>10K</span><span>20K</span><span>30K</span><span>40K+</span></div>
+        <div class="stats" id="stats"></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="status" id="status"></div>
+    <nav class="keys" id="keys">
+      <button data-act="pan"><b>←↑↓→</b> PAN</button>
+      <button data-act="zoomin"><b>+/−</b> ZOOM</button>
+      <button data-act="zip"><b>Z</b> ZIP</button>
+      <button data-act="home"><b>H</b> HOME</button>
+      <button data-act="next"><b>TAB</b> NEXT</button>
+      <button data-act="follow"><b>F</b> FOLLOW</button>
+      <button data-act="labels"><b>L</b> LABELS</button>
+      <button data-act="trails"><b>T</b> TRAILS</button>
+      <button data-act="map"><b>M</b> MAP</button>
+      <button data-act="theme"><b>P</b> PALETTE</button>
+    </nav>
+  </footer>
+</div>
+<div class="crt" aria-hidden="true"></div>
+<div id="boot" class="boot" aria-hidden="true"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
