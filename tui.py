@@ -730,7 +730,7 @@ class App:
     # ---------- main ----------
     def boot(self):
         lines = [
-            "SKYSCOPE TERMINAL 1.0.0  (C) NOVALABS AIRSPACE SYSTEMS",
+            "SKYSCOPE TERMINAL 1.0.0  (C) PHYLAX AIRSPACE SYSTEMS",
             "",
             "MEMORY TEST ............ 640K OK",
             "VECTOR DISPLAY ......... PHOSPHOR READY",

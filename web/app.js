@@ -860,7 +860,7 @@ function boot() {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches || sessionStorage.getItem("skyscope.booted")) { el.remove(); return; }
   try { sessionStorage.setItem("skyscope.booted", "1"); } catch { /* fine */ }
   const lines = [
-    `<span class="c2">SKYSCOPE ${VERSION}</span>  (C) NOVALABS AIRSPACE SYSTEMS`, "",
+    `<span class="c2">SKYSCOPE ${VERSION}</span>  (C) PHYLAX AIRSPACE SYSTEMS`, "",
     "MEMORY TEST .............. <span class='c4'>640K OK</span>",
     "VECTOR DISPLAY ........... <span class='c4'>READY</span>",
     "1090 MHZ RECEIVER ........ <span class='c4'>ONLINE</span>",
